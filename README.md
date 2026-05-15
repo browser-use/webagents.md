@@ -205,6 +205,8 @@ async def main():
 asyncio.run(main())
 ```
 
+To run browser-agent loops like this continuously from your own VPS or Telegram, see [Browser Use Box](https://browser-use.com/bux) and the [15-second demo](https://www.tiktok.com/@browser_use/video/7639824093721758989).
+
 You can also load a manifest directly from a known URL (skipping `<meta>` tag detection):
 
 ```python
